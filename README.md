@@ -1,6 +1,6 @@
 # Todo App
 
-An interactive todo app with CRUD operation and local storage.
+An interactive JavaScript to‑do list application that allows users to add, edit, delete, and manage tasks. This project demonstrates CRUD operations, localStorage persistence, DOM manipulation, and responsive UI design.
 
 ---
 
@@ -20,15 +20,21 @@ An interactive todo app with CRUD operation and local storage.
 
 ## 📸 Screenshots
 
-![Screenshot](./assets/images/screenshot.jpeg)
+![Screenshot](./assets/images/screenshot-1.jpeg)
+![Screenshot](./assets/images/screenshot-2.jpeg)
+![Screenshot](./assets/images/screenshot-3.jpeg)
 
 ---
 
 ## 📚 Features
 
-- Feature 1: Brief description
-- Feature 2: Brief description
-- Feature 3: Brief description
+- **Create tasks**: Add new tasks with a simple input form.
+- **Read tasks**: Display all tasks dynamically from localStorage.
+- **Update tasks**: Edit existing tasks directly in the UI.
+- **Delete tasks**: Remove tasks instantly with delete functionality.
+- **Persistent storage**: Saves tasks using localStorage, so they remain after page reloads.
+- **Responsive design**: Works seamlessly across desktop and mobile browsers.
+- **Modular JavaScript**: Clean separation of logic for readability and scalability.
 
 ---
 
@@ -63,8 +69,11 @@ root/
 
 ## 📌 Future Improvements
 
-- Add accessibility enhancements
-- Improve mobile responsiveness
-- Add more interactive features
+- Add categories or tags for tasks.
+- Implement due dates and reminders.
+- Add drag‑and‑drop functionality for task reordering.
+- Enhance accessibility with ARIA labels and keyboard navigation.
 
 ## ℹ️ About
+
+This project is part of the **FreeCodeCamp JavaScript curriculum** and highlights skills in **CRUD operations, localStorage persistence, DOM manipulation, and interactive UI design**. It serves as a practical example of building a productivity tool with real‑world applications.
